@@ -5,7 +5,7 @@
 🚀 I create projects to improve my skills  
 
 # 💫 About Me:
-- 🔭 learning web development  <br>- 👯 small coding projects  <br>- 🤝 improving my programming skills  <br>- 🌱 HTML, CSS, JavaScript, Phyton  <br>- 💬 Ask me about: coding basics and design  <br>- ⚡ I love technology and creating new things 🚀
+- 🔭 learning web development  <br>- 👯 small coding projects  <br>- 🤝 improving my programming skills  <br>- 🌱 HTML, CSS, JavaScript, Phyton  <br>- 💬 coding basics and design  <br>- ⚡ I love technology and creating new things 🚀
 
 
 ## 🌐 Socials:
