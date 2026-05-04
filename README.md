@@ -1,4 +1,4 @@
-# Hi, I'm [Ton prénom] ✨
+# Hi, I'm Barae✨
 
 💻 Computer science student at GoMyCode  
 🎨 Design student at GoMyCode  
